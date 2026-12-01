@@ -1,0 +1,542 @@
+{
+ "type": "FeatureCollection",
+ "resource_pool": {
+  "rescue_boats": 8,
+  "medical_teams": 5,
+  "pump_units": 6,
+  "supply_trucks": 5
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2209,
+     12.9815
+    ]
+   },
+   "properties": {
+    "name": "Velachery",
+    "priority": 89,
+    "level": "Critical",
+    "depth_m": 1.6,
+    "people_affected": 42000,
+    "buildings_flooded": 5200,
+    "buildings_damaged": 610,
+    "road_blocked_km": 14.2,
+    "nearest_hospital": "Government Chromepet Hospital",
+    "hospital_km": 9.3,
+    "resources": {
+     "rescue_boats": 2,
+     "medical_teams": 1,
+     "pump_units": 1,
+     "supply_trucks": 1
+    },
+    "rank": 1,
+    "reason": "Critical priority: 1.6 m of water, 42,000 people affected and 14.2 km of road blocked. Nearest hospital is Government Chromepet Hospital, 9.3 km away.",
+    "kind": "zone",
+    "data_status": "demo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.213,
+     12.94
+    ]
+   },
+   "properties": {
+    "name": "Pallikaranai",
+    "priority": 78,
+    "level": "Critical",
+    "depth_m": 1.8,
+    "people_affected": 31000,
+    "buildings_flooded": 3900,
+    "buildings_damaged": 480,
+    "road_blocked_km": 11.0,
+    "nearest_hospital": "Government Chromepet Hospital",
+    "hospital_km": 7.9,
+    "resources": {
+     "rescue_boats": 2,
+     "medical_teams": 1,
+     "pump_units": 1,
+     "supply_trucks": 1
+    },
+    "rank": 2,
+    "reason": "Critical priority: 1.8 m of water, 31,000 people affected and 11.0 km of road blocked. Nearest hospital is Government Chromepet Hospital, 7.9 km away.",
+    "kind": "zone",
+    "data_status": "demo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.07,
+     12.905
+    ]
+   },
+   "properties": {
+    "name": "Mudichur",
+    "priority": 68,
+    "level": "High",
+    "depth_m": 2.1,
+    "people_affected": 18000,
+    "buildings_flooded": 2300,
+    "buildings_damaged": 540,
+    "road_blocked_km": 8.5,
+    "nearest_hospital": "Government Chromepet Hospital",
+    "hospital_km": 9.2,
+    "resources": {
+     "rescue_boats": 1,
+     "medical_teams": 1,
+     "pump_units": 1,
+     "supply_trucks": 1
+    },
+    "rank": 3,
+    "reason": "High priority: 2.1 m of water, 18,000 people affected and 8.5 km of road blocked. Nearest hospital is Government Chromepet Hospital, 9.2 km away.",
+    "kind": "zone",
+    "data_status": "demo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1986,
+     12.9624
+    ]
+   },
+   "properties": {
+    "name": "Madipakkam",
+    "priority": 58,
+    "level": "High",
+    "depth_m": 1.3,
+    "people_affected": 24000,
+    "buildings_flooded": 2900,
+    "buildings_damaged": 300,
+    "road_blocked_km": 7.9,
+    "nearest_hospital": "Government Chromepet Hospital",
+    "hospital_km": 6.4,
+    "resources": {
+     "rescue_boats": 1,
+     "medical_teams": 1,
+     "pump_units": 1,
+     "supply_trucks": 1
+    },
+    "rank": 4,
+    "reason": "High priority: 1.3 m of water, 24,000 people affected and 7.9 km of road blocked. Nearest hospital is Government Chromepet Hospital, 6.4 km away.",
+    "kind": "zone",
+    "data_status": "demo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.127,
+     12.9249
+    ]
+   },
+   "properties": {
+    "name": "Tambaram",
+    "priority": 55,
+    "level": "High",
+    "depth_m": 1.1,
+    "people_affected": 26000,
+    "buildings_flooded": 2800,
+    "buildings_damaged": 260,
+    "road_blocked_km": 7.4,
+    "nearest_hospital": "Government Chromepet Hospital",
+    "hospital_km": 3.3,
+    "resources": {
+     "medical_teams": 1,
+     "pump_units": 1,
+     "supply_trucks": 1
+    },
+    "rank": 5,
+    "reason": "High priority: 1.1 m of water, 26,000 people affected and 7.4 km of road blocked. Nearest hospital is Government Chromepet Hospital, 3.3 km away.",
+    "kind": "zone",
+    "data_status": "demo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2231,
+     13.0213
+    ]
+   },
+   "properties": {
+    "name": "Saidapet",
+    "priority": 51,
+    "level": "High",
+    "depth_m": 1.2,
+    "people_affected": 22000,
+    "buildings_flooded": 2500,
+    "buildings_damaged": 230,
+    "road_blocked_km": 6.1,
+    "nearest_hospital": "Government Royapettah Hospital",
+    "hospital_km": 5.8,
+    "resources": {
+     "rescue_boats": 1,
+     "pump_units": 1
+    },
+    "rank": 6,
+    "reason": "High priority: 1.2 m of water, 22,000 people affected and 6.1 km of road blocked. Nearest hospital is Government Royapettah Hospital, 5.8 km away.",
+    "kind": "zone",
+    "data_status": "demo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2279,
+     12.901
+    ]
+   },
+   "properties": {
+    "name": "Sholinganallur",
+    "priority": 44,
+    "level": "Moderate",
+    "depth_m": 1.0,
+    "people_affected": 19000,
+    "buildings_flooded": 2100,
+    "buildings_damaged": 170,
+    "road_blocked_km": 5.6,
+    "nearest_hospital": "Government Chromepet Hospital",
+    "hospital_km": 11.0,
+    "resources": {},
+    "rank": 7,
+    "reason": "Moderate priority: 1.0 m of water, 19,000 people affected and 5.6 km of road blocked. Nearest hospital is Government Chromepet Hospital, 11.0 km away.",
+    "kind": "zone",
+    "data_status": "demo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2667,
+     13.1667
+    ]
+   },
+   "properties": {
+    "name": "Manali",
+    "priority": 41,
+    "level": "Moderate",
+    "depth_m": 1.2,
+    "people_affected": 13000,
+    "buildings_flooded": 1400,
+    "buildings_damaged": 150,
+    "road_blocked_km": 5.0,
+    "nearest_hospital": "Stanley Medical College Hospital",
+    "hospital_km": 6.7,
+    "resources": {
+     "rescue_boats": 1
+    },
+    "rank": 8,
+    "reason": "Moderate priority: 1.2 m of water, 13,000 people affected and 5.0 km of road blocked. Nearest hospital is Stanley Medical College Hospital, 6.7 km away.",
+    "kind": "zone",
+    "data_status": "demo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1548,
+     13.1143
+    ]
+   },
+   "properties": {
+    "name": "Ambattur",
+    "priority": 37,
+    "level": "Moderate",
+    "depth_m": 0.7,
+    "people_affected": 21000,
+    "buildings_flooded": 2200,
+    "buildings_damaged": 90,
+    "road_blocked_km": 4.1,
+    "nearest_hospital": "Kilpauk Medical College Hospital",
+    "hospital_km": 10.3,
+    "resources": {},
+    "rank": 9,
+    "reason": "Moderate priority: 0.7 m of water, 21,000 people affected and 4.1 km of road blocked. Nearest hospital is Kilpauk Medical College Hospital, 10.3 km away.",
+    "kind": "zone",
+    "data_status": "demo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.257,
+     13.0067
+    ]
+   },
+   "properties": {
+    "name": "Adyar",
+    "priority": 36,
+    "level": "Moderate",
+    "depth_m": 0.9,
+    "people_affected": 15000,
+    "buildings_flooded": 1700,
+    "buildings_damaged": 140,
+    "road_blocked_km": 4.0,
+    "nearest_hospital": "Government Royapettah Hospital",
+    "hospital_km": 5.3,
+    "resources": {},
+    "rank": 10,
+    "reason": "Moderate priority: 0.9 m of water, 15,000 people affected and 4.0 km of road blocked. Nearest hospital is Government Royapettah Hospital, 5.3 km away.",
+    "kind": "zone",
+    "data_status": "demo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2461,
+     12.965
+    ]
+   },
+   "properties": {
+    "name": "Perungudi",
+    "priority": 36,
+    "level": "Moderate",
+    "depth_m": 0.9,
+    "people_affected": 14000,
+    "buildings_flooded": 1500,
+    "buildings_damaged": 120,
+    "road_blocked_km": 4.4,
+    "nearest_hospital": "Government Royapettah Hospital",
+    "hospital_km": 10.1,
+    "resources": {},
+    "rank": 11,
+    "reason": "Moderate priority: 0.9 m of water, 14,000 people affected and 4.4 km of road blocked. Nearest hospital is Government Royapettah Hospital, 10.1 km away.",
+    "kind": "zone",
+    "data_status": "demo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.255,
+     13.1167
+    ]
+   },
+   "properties": {
+    "name": "Vyasarpadi",
+    "priority": 35,
+    "level": "Moderate",
+    "depth_m": 0.8,
+    "people_affected": 17000,
+    "buildings_flooded": 1900,
+    "buildings_damaged": 110,
+    "road_blocked_km": 3.8,
+    "nearest_hospital": "Stanley Medical College Hospital",
+    "hospital_km": 3.6,
+    "resources": {},
+    "rank": 12,
+    "reason": "Moderate priority: 0.8 m of water, 17,000 people affected and 3.8 km of road blocked. Nearest hospital is Stanley Medical College Hospital, 3.6 km away.",
+    "kind": "zone",
+    "data_status": "demo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.242,
+     13.0178
+    ]
+   },
+   "properties": {
+    "name": "Kotturpuram",
+    "priority": 31,
+    "level": "Moderate",
+    "depth_m": 1.0,
+    "people_affected": 9000,
+    "buildings_flooded": 1100,
+    "buildings_damaged": 95,
+    "road_blocked_km": 3.2,
+    "nearest_hospital": "Government Royapettah Hospital",
+    "hospital_km": 4.7,
+    "resources": {},
+    "rank": 13,
+    "reason": "Moderate priority: 1.0 m of water, 9,000 people affected and 3.2 km of road blocked. Nearest hospital is Government Royapettah Hospital, 4.7 km away.",
+    "kind": "zone",
+    "data_status": "demo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.3001,
+     13.1643
+    ]
+   },
+   "properties": {
+    "name": "Thiruvottiyur",
+    "priority": 27,
+    "level": "Low",
+    "depth_m": 0.7,
+    "people_affected": 11000,
+    "buildings_flooded": 1200,
+    "buildings_damaged": 80,
+    "road_blocked_km": 3.0,
+    "nearest_hospital": "Stanley Medical College Hospital",
+    "hospital_km": 6.2,
+    "resources": {},
+    "rank": 14,
+    "reason": "Low priority: 0.7 m of water, 11,000 people affected and 3.0 km of road blocked. Nearest hospital is Stanley Medical College Hospital, 6.2 km away.",
+    "kind": "zone",
+    "data_status": "demo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2341,
+     13.0418
+    ]
+   },
+   "properties": {
+    "name": "T. Nagar",
+    "priority": 24,
+    "level": "Low",
+    "depth_m": 0.6,
+    "people_affected": 12000,
+    "buildings_flooded": 900,
+    "buildings_damaged": 40,
+    "road_blocked_km": 2.0,
+    "nearest_hospital": "Government Royapettah Hospital",
+    "hospital_km": 3.6,
+    "resources": {},
+    "rank": 15,
+    "reason": "Low priority: 0.6 m of water, 12,000 people affected and 2.0 km of road blocked. Nearest hospital is Government Royapettah Hospital, 3.6 km away.",
+    "kind": "zone",
+    "data_status": "demo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2255,
+     13.0521
+    ]
+   },
+   "properties": {
+    "name": "Kodambakkam",
+    "priority": 20,
+    "level": "Low",
+    "depth_m": 0.5,
+    "people_affected": 10000,
+    "buildings_flooded": 700,
+    "buildings_damaged": 30,
+    "road_blocked_km": 1.6,
+    "nearest_hospital": "Kilpauk Medical College Hospital",
+    "hospital_km": 3.9,
+    "resources": {},
+    "rank": 16,
+    "reason": "Low priority: 0.5 m of water, 10,000 people affected and 1.6 km of road blocked. Nearest hospital is Kilpauk Medical College Hospital, 3.9 km away.",
+    "kind": "zone",
+    "data_status": "demo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2767,
+     13.0803
+    ]
+   },
+   "properties": {
+    "kind": "hospital",
+    "name": "Government General Hospital"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2877,
+     13.1097
+    ]
+   },
+   "properties": {
+    "kind": "hospital",
+    "name": "Stanley Medical College Hospital"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2442,
+     13.0825
+    ]
+   },
+   "properties": {
+    "kind": "hospital",
+    "name": "Kilpauk Medical College Hospital"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.265,
+     13.0538
+    ]
+   },
+   "properties": {
+    "kind": "hospital",
+    "name": "Government Royapettah Hospital"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1407,
+     12.9515
+    ]
+   },
+   "properties": {
+    "kind": "hospital",
+    "name": "Government Chromepet Hospital"
+   }
+  }
+ ]
+}

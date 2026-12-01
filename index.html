@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DisasterSense Chennai: flood assessment and response</title>
+<link rel="stylesheet" href="lib/leaflet.css"><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="top"><a class="brand" href="#top">DisasterSense Chennai</a>
+<nav><a href="#map">Map</a><a href="#data">Affected areas</a><a href="#plan">Response plan</a></nav></header>
+<p class="demo">Demonstration data. All figures are simulated for a Chennai flood scenario. Replace <code>data/chennai_affected_areas.geojson</code> with your pipeline's output.</p>
+<main id="top">
+<section class="hero"><div>
+<h1>Where Chennai needs help first</h1>
+<p class="lede">Drone video, satellite imagery and map data are combined to find flooded areas, estimate damage, check road access and rank where rescue teams should go.</p>
+<dl id="totals"></dl></div>
+<img src="assets/chennai-map.svg" alt="Schematic map of Chennai with flooded areas sized by people affected and coloured by priority"></section>
+<section id="map"><h2>Affected areas on the map</h2>
+<p>Circle size shows people affected. Colour shows priority. Select a level to filter the map and the table.</p>
+<div class="bar" id="filters"></div><div id="leaflet"></div></section>
+<section id="data"><h2>Affected-area data</h2>
+<p>Select a column heading to sort. Select an area name to find it on the map.</p>
+<p class="dl"><a href="data/chennai_affected_areas.csv" download>Download CSV</a> <a href="data/chennai_affected_areas.geojson" download>Download GeoJSON</a></p>
+<div class="scroll"><table id="tbl"><thead></thead><tbody></tbody></table></div></section>
+<section id="plan"><h2>Response plan</h2><p id="pool"></p><ol id="planList"></ol></section>
+</main>
+<footer>Priority score = water depth (40%) + people affected (35%) + blocked roads (25%). Hospital distances are straight-line.</footer>
+<script src="lib/leaflet.js"></script><script src="data/data.js"></script><script src="app.js"></script>
+</body></html>
